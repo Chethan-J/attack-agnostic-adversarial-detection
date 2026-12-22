@@ -1,0 +1,7 @@
+streamlit==1.69.0
+torch==2.14.1
+torchvision==0.29.1
+scikit-learn==1.6.1
+joblib==1.6.0
+numpy==2.4.6
+Pillow==13.0.0
